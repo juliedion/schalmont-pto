@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "events": [
   {
    "title": "3-4 Dance",
@@ -24,12 +24,6 @@
    "date": "2027-06-12",
    "end": "2027-06-12",
    "href": "/8thgradedance"
-  },
-  {
-   "title": "Breakfast with Santa & Craft Fair",
-   "date": "2026-12-05",
-   "end": "2026-12-05",
-   "href": "/craft-fair"
   },
   {
    "title": "Holiday Shoppe",
@@ -62,12 +56,6 @@
    "href": "/event?d=2027-05-10&t=kindergarten-screening"
   },
   {
-   "title": "Light the Loop - Class of 2028 Fundraiser",
-   "date": "2026-12-05",
-   "end": "2026-12-05",
-   "href": "/lightheloop"
-  },
-  {
    "title": "School Spirit Friday",
    "date": "2026-12-18",
    "end": "2027-06-18",
@@ -78,12 +66,6 @@
    "date": "2027-03-26",
    "end": "2027-03-26",
    "href": "/event?d=2027-03-26&t=spring-spiritwear-drop"
-  },
-  {
-   "title": "Storytime at the Shelter (APF)",
-   "date": "2026-12-05",
-   "end": "2026-12-05",
-   "href": "/storytime-at-the-shelter"
   }
  ]
 }
